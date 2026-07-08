@@ -1,0 +1,17 @@
+{
+  "name": "Robotrola",
+  "short_name": "Robotrola",
+  "description": "Open-source companion robotics. Beauty. Intelligence. Privacy.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080a",
+  "theme_color": "#08080a",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

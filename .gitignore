@@ -1,0 +1,5 @@
+.vercel
+.no-amnesia/
+output/imagegen/*.png
+.DS_Store
+*.log
